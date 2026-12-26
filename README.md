@@ -6,7 +6,7 @@
 
 **Independent developer exploring software, hardware, and embedded systems.**
 
-[GitHub profile](https://github.com/microcodespace) · [Browse public repositories](https://github.com/microcodespace?tab=repositories)
+[GitHub profile](https://github.com/microcodespace) · [Browse public repositories](https://github.com/microcodespace?tab=repositories) · [Portfolio](https://microcodespace.github.io/microcodespace/)
 
 </div>
 
@@ -36,6 +36,8 @@ This profile repository contains the GitHub introduction, original brand assets,
 **Built with:** Astro, TypeScript, CSS, Markdown, and SVG.
 
 [View the source repository](https://github.com/microcodespace/microcodespace)
+
+[Visit the live portfolio](https://microcodespace.github.io/microcodespace/)
 
 No separate public engineering-project repositories were available to feature during this profile review. This section will stay focused on work that can be verified.
 
