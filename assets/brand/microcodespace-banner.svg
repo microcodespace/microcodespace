@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Microcode profile banner</title>
+  <desc id="description">A dark technical editorial banner featuring the µC mark, Microcode wordmark, and the interests software, hardware, and embedded systems.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#A1A5AA" stroke-opacity=".08" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="10" fill="#101113"/>
+  <rect width="1200" height="360" rx="10" fill="url(#grid)"/>
+  <path d="M760 0v360M790 0v360" stroke="#30343A" stroke-width="1"/>
+  <path d="M0 30h1200" stroke="#30343A" stroke-width="1"/>
+  <rect x="86" y="94" width="64" height="64" fill="#181A1D" stroke="#C8323E" stroke-width="2"/>
+  <path d="M86 108h9M86 144h9M141 108h9M141 144h9" stroke="#C8323E" stroke-width="2"/>
+  <text x="118" y="137" text-anchor="middle" fill="#F1F0EC" font-family="Segoe UI, Arial, sans-serif" font-size="24" font-weight="700" letter-spacing="-3">µC</text>
+  <text x="86" y="216" fill="#F1F0EC" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" letter-spacing="-1">MICROCODE</text>
+  <path d="M88 240h70" stroke="#C8323E" stroke-width="3"/>
+  <text x="86" y="278" fill="#A1A5AA" font-family="Segoe UI, Arial, sans-serif" font-size="19">Independent developer working across</text>
+  <text x="86" y="310" fill="#F1F0EC" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="2">SOFTWARE  /  HARDWARE  /  EMBEDDED SYSTEMS</text>
+  <g fill="none" stroke="#C8323E" stroke-width="2">
+    <path d="M884 96h76v72h74"/>
+    <path d="M884 264h76v-72h74"/>
+    <path d="M1050 96h50v50"/>
+    <path d="M1050 264h50v-50"/>
+  </g>
+  <g fill="#FF858B">
+    <circle cx="884" cy="96" r="4"/><circle cx="884" cy="264" r="4"/>
+    <circle cx="1100" cy="146" r="4"/><circle cx="1100" cy="214" r="4"/>
+  </g>
+  <rect x="960" y="146" width="90" height="90" fill="#181A1D" stroke="#C8323E" stroke-width="2"/>
+  <rect x="973" y="159" width="64" height="64" fill="#101113" stroke="#30343A"/>
+  <path d="M995 176h17l-13 16h15l-12 18" fill="none" stroke="#F1F0EC" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+</svg>

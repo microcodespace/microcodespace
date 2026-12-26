@@ -1,12 +1,12 @@
 <div align="center">
 
-![Microcode Space: an abstract circuit-inspired banner in violet and blue, representing independent work across software, hardware, and embedded systems.](assets/microcodespace-banner.svg)
+![Microcode profile banner: the µC mark, MICROCODE wordmark, and software, hardware, and embedded systems interests on a dark technical grid.](assets/brand/microcodespace-banner.svg)
 
 # Microcode
 
-**Independent developer working across software, hardware, and embedded systems.**
+**Independent developer exploring software, hardware, and embedded systems.**
 
-[GitHub profile](https://github.com/microcodespace) · [Browse repositories](https://github.com/microcodespace?tab=repositories)
+[GitHub profile](https://github.com/microcodespace) · [Browse public repositories](https://github.com/microcodespace?tab=repositories)
 
 </div>
 
@@ -14,25 +14,43 @@
 
 ## About
 
-I explore ideas where code meets the physical world. This profile is a home for projects, practical experiments, and work in progress across software and hardware.
+I am a technically curious independent developer interested in understanding and building systems across software and hardware. I use this profile to share projects and practical experiments as they become ready to explore.
 
 ## Areas of interest
 
-| Software | Hardware | Embedded systems |
-| --- | --- | --- |
-| Building useful tools and focused applications. | Exploring the devices and components behind an idea. | Connecting software to real-world hardware. |
+These are interests and directions of exploration, not claims of professional specialization.
 
-## Explore
+| Area | What I am curious about |
+| --- | --- |
+| Software and systems | How applications, system software, and operating environments fit together. |
+| Embedded and hardware | How code meets devices, electronics, and physical constraints. |
+| Infrastructure and networks | How protocols, services, and infrastructure work together. |
+| Computation and automation | AI, computational technologies, automation, and robotics. |
 
-- **Projects:** [Browse all public repositories](https://github.com/microcodespace?tab=repositories).
-- **Updates:** [See recent activity](https://github.com/microcodespace?tab=overview).
+## Featured work
 
-## Get in touch
+### Microcode profile and portfolio
 
-Have a question or an idea related to a project? Open an issue in that project's repository, or connect with me through [GitHub](https://github.com/microcodespace).
+This profile repository contains the GitHub introduction, original brand assets, and the source for the static portfolio.
+
+**Built with:** Astro, TypeScript, CSS, Markdown, and SVG.
+
+[View the source repository](https://github.com/microcodespace/microcodespace)
+
+No separate public engineering-project repositories were available to feature during this profile review. This section will stay focused on work that can be verified.
+
+## Technologies in this repository
+
+The list describes the implementation of this profile and portfolio; it is not a claim of broader professional proficiency.
+
+`Astro` · `TypeScript` · `CSS` · `Markdown` · `SVG`
+
+## Contact
+
+GitHub is my verified public point of contact: [@microcodespace](https://github.com/microcodespace).
 
 <div align="center">
 
-*Curious ideas. Thoughtful builds. Useful things.*
+**µC** · Curious ideas. Thoughtful builds. Useful things.
 
 </div>
