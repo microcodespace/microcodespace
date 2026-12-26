@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title description">
+  <title id="title">Microcode Space</title>
+  <desc id="description">A violet and blue circuit-inspired illustration representing software, hardware, and embedded systems.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#10152f"/>
+      <stop offset="1" stop-color="#17102c"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#8b7bff"/>
+      <stop offset="1" stop-color="#53d8ed"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#806dff" stop-opacity=".24"/>
+      <stop offset="1" stop-color="#806dff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#b6c4ff" stroke-opacity=".055" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="360" rx="28" fill="url(#background)"/>
+  <rect width="1200" height="360" rx="28" fill="url(#grid)"/>
+  <circle cx="900" cy="180" r="210" fill="url(#glow)"/>
+  <g fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" opacity=".8">
+    <path d="M770 100H850V132" stroke-width="3"/>
+    <path d="M770 260H850V228" stroke-width="3"/>
+    <path d="M1030 100H950V132" stroke-width="3"/>
+    <path d="M1030 260H950V228" stroke-width="3"/>
+    <path d="M900 78V110M900 250V282M748 180H790M1010 180H1052" stroke-width="3"/>
+  </g>
+  <g fill="#53d8ed">
+    <circle cx="770" cy="100" r="5"/><circle cx="770" cy="260" r="5"/>
+    <circle cx="1030" cy="100" r="5"/><circle cx="1030" cy="260" r="5"/>
+    <circle cx="900" cy="78" r="5"/><circle cx="900" cy="282" r="5"/>
+    <circle cx="748" cy="180" r="5"/><circle cx="1052" cy="180" r="5"/>
+  </g>
+  <rect x="820" y="110" width="160" height="140" rx="22" fill="#15182f" stroke="url(#accent)" stroke-width="2"/>
+  <rect x="842" y="132" width="116" height="96" rx="14" fill="#1d2140" stroke="#8b7bff" stroke-opacity=".55"/>
+  <path d="M870 162h18l-12 18h20l-14 20" fill="none" stroke="url(#accent)" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+  <circle cx="932" cy="167" r="5" fill="#53d8ed"/>
+  <circle cx="932" cy="191" r="5" fill="#8b7bff"/>
+  <circle cx="932" cy="215" r="5" fill="#53d8ed"/>
+  <text x="88" y="110" fill="#a99cff" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="4">INDEPENDENT DEVELOPER</text>
+  <text x="84" y="190" fill="#f4f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="68" font-weight="700" letter-spacing="-2">MICROCODE</text>
+  <text x="89" y="239" fill="#f4f3ff" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="400" letter-spacing="8">SPACE</text>
+  <rect x="88" y="270" width="66" height="3" rx="1.5" fill="url(#accent)"/>
+  <text x="88" y="310" fill="#c4c8e2" font-family="Segoe UI, Arial, sans-serif" font-size="16" letter-spacing="2">SOFTWARE  /  HARDWARE  /  EMBEDDED</text>
+</svg>
