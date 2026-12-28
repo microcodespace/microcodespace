@@ -1,0 +1,12 @@
+{
+  "name": "microcodespace-portfolio",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "portfolio:sync": "node scripts/sync-portfolio.mjs",
+    "previews": "node scripts/create-project-previews.mjs"
+  },
+  "devDependencies": {
+    "playwright": "^1.66.1"
+  }
+}
