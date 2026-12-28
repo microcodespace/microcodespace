@@ -1,0 +1,47 @@
+[
+  {
+    "slug": "flipper-lab",
+    "name": "FLIPPER LAB",
+    "description": "An interactive, browser-isolated simulator for embedded hardware, electronics, communication protocols, and defensive systems, with six virtual labs and guided missions.",
+    "demoUrl": "https://flipper-zero-virtual.vercel.app/",
+    "repositoryUrl": "https://github.com/microcodespace/flipper-lab",
+    "previewImage": "previews/flipper-lab.png",
+    "previewImageAlt": "FLIPPER LAB homepage introducing the browser-isolated hardware simulator and showing workspace and academy launch controls.",
+    "previewVideo": "previews/flipper-lab.webm",
+    "tourSummary": "This silent scroll-through starts at the simulator introduction and moves through its educational labs and guided learning paths. It contains no narration or soundtrack.",
+    "tourSteps": [
+      "The opening describes a browser-isolated simulator and states that it performs no real RF transmission or external network scanning.",
+      "The lab overview introduces protocol analysis, electronics and logic, a virtual operating system and network studio, 3D hardware, academy missions, and isolated scenarios."
+    ]
+  },
+  {
+    "slug": "werk",
+    "name": "WERK",
+    "description": "A curated library of open-source software repositories, designed to make worthwhile projects easier to discover, study, and revisit.",
+    "demoUrl": "https://werk-repo.vercel.app/#/",
+    "repositoryUrl": "https://github.com/microcodespace/werk",
+    "previewImage": "previews/werk.png",
+    "previewImageAlt": "WERK homepage with its curated software-library headline and links to enter the library and learn about its method.",
+    "previewVideo": "previews/werk.webm",
+    "tourSummary": "This silent scroll-through introduces WERK and its curated software library, then moves through the page without narration or soundtrack.",
+    "tourSteps": [
+      "The opening frames WERK as a curated library of open-source software repositories worth discovering, learning from, and returning to.",
+      "The page navigation exposes the About, Why WERK, FAQ, and Methodology sections, alongside a direct entry point to the library."
+    ]
+  },
+  {
+    "slug": "maria",
+    "name": "MARIA",
+    "description": "An independent index of 2,500 digital creation resources, from open-source libraries and developer APIs to 3D pipelines and creative tools, organized across six disciplines.",
+    "demoUrl": "https://maria-ashen-seven.vercel.app/",
+    "repositoryUrl": "https://github.com/microcodespace/maria",
+    "previewImage": "previews/maria.png",
+    "previewImageAlt": "MARIA archive homepage showing its discovery navigation, 2,500 listed resources, six disciplines, and exploration links.",
+    "previewVideo": "previews/maria.webm",
+    "tourSummary": "This silent scroll-through introduces MARIA's digital-resource archive and discovery routes. It contains no narration or soundtrack.",
+    "tourSteps": [
+      "The opening identifies MARIA as a curated directory of 2,500 digital tools, creative resources, and developer utilities.",
+      "The archive presents six disciplines, resource discovery, starter stacks, and a workspace stack."
+    ]
+  }
+]

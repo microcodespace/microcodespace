@@ -4,7 +4,7 @@ import path from "node:path";
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
 const readmePath = path.join(root, "README.md");
-const projectsPath = path.join(root, "data", "projects.json");
+const projectsPath = path.join(root, "src", "data", "projects.json");
 const readme = await readFile(readmePath, "utf8");
 const projects = JSON.parse(await readFile(projectsPath, "utf8"));
 const startMarker = "<!-- projects:start -->";
@@ -24,8 +24,35 @@ if (
 }
 
 const section = projects
-  .map(({ slug, name, description, demoUrl, repositoryUrl }) => {
-    if (![slug, name, description, demoUrl, repositoryUrl].every(Boolean)) {
+  .map((project) => {
+    const {
+      slug,
+      name,
+      description,
+      demoUrl,
+      repositoryUrl,
+      previewImage,
+      previewImageAlt,
+      previewVideo,
+      tourSummary,
+      tourSteps
+    } = project;
+
+    if (
+      ![
+        slug,
+        name,
+        description,
+        demoUrl,
+        repositoryUrl,
+        previewImage,
+        previewImageAlt,
+        previewVideo,
+        tourSummary
+      ].every(Boolean) ||
+      !Array.isArray(tourSteps) ||
+      tourSteps.length === 0
+    ) {
       throw new Error(`Project entry is missing a required field: ${slug || name || "unknown"}`);
     }
 
@@ -36,9 +63,10 @@ const section = projects
       "",
       `- [Open the ${name} live project](${demoUrl})`,
       `- [View the ${name} GitHub repository](${repositoryUrl})`,
-      `- [Watch the ${name} automated visual tour](previews/${slug}.webm)`,
+      `- [Watch the silent ${name} visual tour](public/${previewVideo})`,
+      `- [Read the ${name} tour text guide](public/previews/${slug}-guide.md)`,
       "",
-      `![Screenshot preview of ${name}](previews/${slug}.png)`
+      `![${previewImageAlt}](public/${previewImage})`
     ].join("\n");
   })
   .join("\n\n");

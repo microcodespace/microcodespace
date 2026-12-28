@@ -1,12 +1,31 @@
 {
-  "name": "microcodespace-portfolio",
+  "name": "microcode-portfolio",
   "private": true,
+  "version": "1.0.0",
   "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
   "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "check": "astro check",
+    "test": "node scripts/verify-build.mjs",
     "portfolio:sync": "node scripts/sync-portfolio.mjs",
     "previews": "node scripts/create-project-previews.mjs"
   },
+  "dependencies": {
+    "astro": "7.5.3"
+  },
   "devDependencies": {
-    "playwright": "^1.66.1"
+    "@astrojs/check": "0.9.12",
+    "playwright": "^1.66.1",
+    "typescript": "6.0.3"
+  },
+  "overrides": {
+    "css-select": "7.0.0",
+    "css-what": "8.1.0",
+    "domutils": "4.1.2"
   }
 }

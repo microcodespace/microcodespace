@@ -1,21 +1,38 @@
-import { mkdtemp, mkdir, readFile, rm } from "node:fs/promises";
+import { mkdtemp, mkdir, readFile, rm, writeFile } from "node:fs/promises";
 import { tmpdir } from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
 
 const root = path.dirname(path.dirname(fileURLToPath(import.meta.url)));
-const projectsPath = path.join(root, "data", "projects.json");
-const outputDirectory = path.join(root, "previews");
+const projectsPath = path.join(root, "src", "data", "projects.json");
+const outputDirectory = path.join(root, "public", "previews");
 const projects = JSON.parse(await readFile(projectsPath, "utf8"));
 const recordingDirectory = await mkdtemp(path.join(tmpdir(), "microcodespace-previews-"));
 const browser = await chromium.launch({ headless: true });
+const allowedHosts = new Set([
+  "flipper-zero-virtual.vercel.app",
+  "werk-repo.vercel.app",
+  "maria-ashen-seven.vercel.app"
+]);
 
 try {
   await mkdir(outputDirectory, { recursive: true });
 
   for (const project of projects) {
-    const expectedHost = new URL(project.demoUrl).hostname;
+    const targetUrl = new URL(project.demoUrl);
+    if (
+      !/^[a-z0-9]+(?:-[a-z0-9]+)*$/.test(project.slug) ||
+      targetUrl.protocol !== "https:" ||
+      !allowedHosts.has(targetUrl.hostname) ||
+      !Array.isArray(project.tourSteps) ||
+      project.tourSteps.length === 0 ||
+      !project.tourSummary
+    ) {
+      throw new Error(`Invalid preview configuration for ${project.name || "unknown project"}.`);
+    }
+
+    const expectedHost = targetUrl.hostname;
     const context = await browser.newContext({
       viewport: { width: 1280, height: 720 },
       recordVideo: {
@@ -64,6 +81,23 @@ try {
     await page.waitForTimeout(500);
     await context.close();
     await video.saveAs(path.join(outputDirectory, `${project.slug}.webm`));
+
+    const guide = [
+      `# ${project.name} visual-tour text guide`,
+      "",
+      project.tourSummary,
+      "",
+      "## Tour steps",
+      "",
+      ...project.tourSteps.map((step) => `- ${step}`),
+      "",
+      `Visit the [${project.name} live project](${project.demoUrl}).`
+    ].join("\n");
+
+    await writeFile(
+      path.join(outputDirectory, `${project.slug}-guide.md`),
+      `${guide}\n`
+    );
 
     console.log(`Created ${project.slug} preview for "${title}".`);
   }

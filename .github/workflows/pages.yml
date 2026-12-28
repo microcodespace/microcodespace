@@ -1,0 +1,78 @@
+name: Build and deploy portfolio
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+  schedule:
+    - cron: "0 9 1 * *"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7.0.1
+      - name: Set up Node.js
+        uses: actions/setup-node@v7.2.0
+        with:
+          node-version: 24
+      - name: Install dependencies
+        run: npm ci --no-audit --no-fund
+      - name: Install Chromium for scheduled or manual previews
+        if: github.event_name != 'push'
+        run: npx playwright install --with-deps chromium
+      - name: Capture project previews
+        if: github.event_name != 'push'
+        run: npm run previews
+      - name: Sync portfolio project entries
+        run: npm run portfolio:sync
+      - name: Audit production dependencies
+        run: npm audit --audit-level=high
+      - name: Check Astro and TypeScript
+        run: npm run check
+      - name: Build static site
+        run: npm run build
+      - name: Verify build output
+        run: npm test
+      - name: Publish updated portfolio and preview files
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md public/previews
+          if git diff --cached --quiet; then
+            echo "Portfolio entries and previews have not changed."
+            exit 0
+          fi
+          git commit -m "Refresh portfolio project previews"
+          git push
+      - name: Configure GitHub Pages
+        uses: actions/configure-pages@v6.0.0
+      - name: Upload Pages artifact
+        uses: actions/upload-pages-artifact@v5.0.1
+        with:
+          path: dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    permissions:
+      pages: write
+      id-token: write
+    steps:
+      - name: Deploy to GitHub Pages
+        id: deployment
+        uses: actions/deploy-pages@v5.0.1
